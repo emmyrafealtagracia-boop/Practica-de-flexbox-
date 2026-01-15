@@ -1,0 +1,27 @@
+
+header {
+  background-color: #a07693;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+
+.contenedor {
+
+  flex-wrap: row wrap;
+  border: #11101196;
+  display: flex;                 
+  justify-content: space-around; 
+  align-items: center;          
+  padding: 5px;
+}
+
+
+.caja {
+  background-color: rgb(173, 57, 144);
+  padding: 20px;
+  width: 120px;
+  text-align: center;
+  border-radius: 8px;
+}
